@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OWAIS | Personal Portfolio</title>
+  <meta name="description" content="Welcome to Owais's personal portfolio.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: #09090f;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #242432;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      color: #b99aff;
+    }
+
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: #b99aff; }
+
+    .hero {
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 70px 20px;
+      background: radial-gradient(ellipse at top, #252044 0%, #09090f 65%);
+    }
+
+    .avatar {
+      width: 125px;
+      height: 125px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 45px;
+      font-weight: bold;
+      color: white;
+      background: linear-gradient(135deg, #7954e8, #bd8cff);
+      border: 4px solid #30234d;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span { color: #b99aff; }
+
+    .hero p {
+      color: #aaa8ba;
+      max-width: 550px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      border-radius: 30px;
+      background: #9a78f5;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 75px 10%;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    .section-title span { color: #b99aff; }
+
+    .description {
+      max-width: 650px;
+      margin: auto;
+      color: #aaa8ba;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: #14141f;
+      border: 1px solid #29283a;
+      border-radius: 16px;
+      padding: 28px;
+      text-align: left;
+    }
+
+    .card h3 {
+      color: #c5aaff;
+      margin-bottom: 12px;
+    }
+
+    .card p { color: #aaa8ba; }
+
+    #contact { background: #10101a; }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #888;
+      border-top: 1px solid #252432;
+    }
+
+    @media(max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+      nav a { margin: 0 7px; }
+      section { padding: 55px 7%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">OWAIS.</div>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="avatar">O</div>
+    <p>HELLO, WELCOME TO MY WEBSITE</p>
+    <h1>I'm <span>Owais</span></h1>
+    <p>
+      Welcome to my personal portfolio.
+      This is where I share my journey,
+      interests and creative projects.
+    </p>
+    <a href="#about" class="btn">Discover More</a>
+  </header>
+
+  <section id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <p class="description">
+      Hello! I'm Owais. Welcome to my personal
+      corner of the internet. I'm passionate
+      about learning new things, exploring
+      technology and building something creative.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="cards">
+      <div class="card">
+        <h3>My First Website</h3>
+        <p>My personal website and first online project.</p>
+      </div>
+      <div class="card">
+        <h3>My Journey</h3>
+        <p>My learning journey and future goals.</p>
+      </div>
+      <div class="card">
+        <h3>Creative Ideas</h3>
+        <p>A place to showcase my future ideas and work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <p class="description">
+      Thank you for visiting my website!
+      You can connect with me through my social profiles.
+    </p>
+  </section>
+
+  <footer>
+    © 2026 Owais. All rights reserved.
+  </footer>
+
+</body>
+</html>
